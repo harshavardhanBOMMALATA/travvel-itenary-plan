@@ -57,8 +57,3 @@ Showcases clean, scalable, frontend-only development with clear potential to gro
 
 ---
 
-❤️ Made with passion by **Raghunandan**
-
-📱 Connect:  
-- LinkedIn: [https://www.linkedin.com/in/raghunandan0/](https://www.linkedin.com/in/raghunandan0/)  
-- GitHub: [https://github.com/Raghunandan0](https://github.com/Raghunandan0)
